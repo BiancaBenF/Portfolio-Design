@@ -1,0 +1,74 @@
+/* 1. De buitenkant van de pagina is wit */
+html {
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. De body is salie met witte tekst */
+body {
+    background-color: #9caf88;
+    max-width: 900px;
+    margin: 40px auto;
+    color: #ffffff; /* Maakt alle tekst wit */
+    font-family: Arial, sans-serif;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* 3. FOTO: Deze code zorgt dat de foto niet te groot wordt */
+img {
+    display: block;
+    margin: 30px auto;
+    width: 350px;       /* Hier bepaal je de grootte van de foto */
+    height: auto;
+    border: 2px solid #ffffff; /* Een wit randje om de foto staat prachtig op groen */
+}
+
+/* 4. NAVIGATIE: Knoppen met witte outlines en ruimte ertussen */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.nav-button {
+    text-decoration: none;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px 25px;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #ffffff;
+    color: #9caf88;
+}
+
+/* 5. TABEL: Witte lijnen zodat ze zichtbaar zijn op het groen */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: #ffffff; /* Tekst in de tabel ook wit */
+}
+
+th, td {
+    border: 1px solid #ffffff; /* DIT MAAKT DE LIJNEN WEER ZICHTBAAR */
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: rgba(255, 255, 255, 0.1); /* Subtiel lichtere kopregel */
+}
+
+/* 6. FORMULIER: Zorg dat de labels ook wit zijn */
+label {
+    display: block;
+    margin-top: 10px;
+    color: #ffffff;
+}
